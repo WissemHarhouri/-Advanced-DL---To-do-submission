@@ -1,0 +1,24 @@
+# Ignore Qdrant database storage
+qdrant_storage/
+*.dat
+*.idx
+*.bin
+
+# Ignore venvs
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Git files
+.git
+.gitignore
+
+# Ignore local configs
+.env
+*.log
+
+logs/
+__pycache__/
+*.pyc
+.env

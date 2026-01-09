@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#ff849dff"             # Accent for buttons and highlights
+backgroundColor = "#ffffffff"          # Main background
+secondaryBackgroundColor = "#fff7f8ff" # Cards and sections
+textColor = "#16011cff"                # Regular text
+font = "Roboto, sans-serif"
+
+# Trick: set primary color to white for button text
+# Unfortunately, Streamlit uses primaryColor for text in buttons, so you can "invert" your gradient via CSS for buttons.
